@@ -4,7 +4,7 @@
 
 1. Clone this repo.
 
-1. To run full benchmarks using Benchmark.js, change `quick?` in `src/bench/core.clj` to `false`.
+1. To run full benchmarks using [Benchmark.js](https://benchmarkjs.com/), change `quick?` in `src/bench/core.clj` to `false`.
 
 1. To select which versions to run the benchmarks against, edit `versions` variable in `run.py`. By default, it'll run it against all releases since 1.7+.
 
