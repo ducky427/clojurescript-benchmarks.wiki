@@ -7,4 +7,4 @@ cd WebKit
 Tools/Scripts/build-webkit --jsc-only
 ```
 
-More details [here](https://constellation.github.io/blog/2016/05/02/how-to-build-javascriptcore-on-your-machine/) and [here](https://github.com/mfikes/planck/wiki/JavaScriptCore-Build-Notes)
+More details [here](https://constellation.github.io/blog/2016/05/02/how-to-build-javascriptcore-on-your-machine/) and [here](https://github.com/mfikes/planck/wiki/JavaScriptCore-Build-Notes).
