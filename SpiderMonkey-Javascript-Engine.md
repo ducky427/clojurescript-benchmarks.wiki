@@ -1,1 +1,1 @@
-Download latest SpiderMonkey engine from [here](https://ftp.mozilla.org/pub/firefox/nightly/latest-mozilla-central/)
+Download latest SpiderMonkey engine from [here](https://ftp.mozilla.org/pub/firefox/nightly/latest-mozilla-central/).
