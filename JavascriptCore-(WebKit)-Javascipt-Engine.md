@@ -1,6 +1,6 @@
 Make sure GCC v4.9+ is installed.
 
-```
+```bash
 sudo apt install libicu-dev python ruby bison flex cmake build-essential ninja-build git gperf
 git clone git://git.webkit.org/WebKit.git
 cd WebKit
